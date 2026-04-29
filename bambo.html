@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="qazwsx.css">
+</head>
+<body bgcolor="aqua">
+<header>
+    <nav>
+        <h2 class="logo">Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Service</a></li>
+            <li><a href="#skills">Skill</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Hello, I am naruto ucheha </h1>
+        <h3><span id="typing">contnew</span></h3>
+        <a href="#contact" class="btn">Contact</a>
+    </div>
+</section>
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+        <img src="IMG.jpg" alt="" width="300px"height="350px">
+        <p>
+            Hi, my name is Tesfa Derbie. I am a Web Design teacher.
+            ### The Forgotten Prince: A Tale of Betrayal and Redemption
+             In the heart of the South Palace, where opulence met shadows, lived Prince Jack, a figure shrouded in neglect and disdain.
+            Born with health issues that rendered him powerless, he was the embodiment of disappointment in the eyes of his royal family.
+            His father, the king, had long since turned his back on him, favoring Jack's half-brother, John, who basked in the admiration of the court.
+            The whispers of the palace echoed with contempt, branding Jack as the weakling, the unwanted shadow of a lineage that craved strength and valor.
+            Jack's life had been a tapestry woven with threads of sorrow. At the tender age of ten, John had 
+            suffered a tragic loss when their mother was murdered by hired assassins.
+            
+        </p>
+    </div>
+</section>
+<section id="services" class="services">
+    <h2>My Services</h2>
+    <p>### The Forgotten Prince: A Tale of Betrayal and Redemption
+             In the heart of the South Palace, where opulence met shadows, lived Prince Jack, a figure shrouded in neglect and disdain.
+            Born with health issues that rendered him powerless, he was the embodiment of disappointment in the eyes of his royal family.
+            His father, the king, had long since turned his back on him, favoring Jack's half-brother, John, who basked in the admiration of the court.
+            The whispers of the palace echoed with contempt, branding Jack as the weakling, the unwanted shadow of a lineage that craved strength and valor.
+            Jack's life had been a tapestry woven with threads of sorrow. At the tender age of ten, John had 
+            suffered a tragic loss when their mother was murdered by hired assassins.
+       </p>
+    <div class="service-box">
+        <h3>Web Design</h3>
+        <p>I design websites using HTML, CSS, JS</p>
+    </div>
+    <div class="service-box">
+        <h3>App Design</h3>
+        <p>I design applications UI/UX</p>
+    </div>
+    <div class="service-box">
+        <h3>Teaching</h3>
+        <p>I teach web development</p>
+    </div>
+</section>
+<section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <p>
+        🏰 **Before Becoming a Shadow**
+        Igris was originally a **knight commander** who served the **Shadow Monarch** (the ruler of shadows).
+        He was known for his **honor, loyalty, and incredible sword skills**.
+        Even before meeting Jin-Woo, Igris was already very powerful.
+    </p>
+    <p>
+        ⚔️ **First Appearance*
+       Jin-Woo meets Igris in a **dungeon castle (Job Change Quest)**.
+       Igris appears as a **red-armored knight with a sword**.
+       They fight, and it is one of Jin-Woo’s **hardest battles early on**
+    </p>
+    <p>
+    **Becoming a Shadow**
+
+* After defeating him, Jin-Woo uses his power:
+      “Arise”
+      Igris becomes one of his **first elite shadow soldiers**.
+      From then on, he serves Jin-Woo with **absolute loyalty**.
+    </p>
+    <div class="skill">
+        <span>HTML 90%</span>
+        <div class="bar"><div class="html"></div></div>
+    </div>
+    <div class="skill">
+        <span>css 85%</span>
+        <div class="bar"><div class="css"></div></div>
+    </div>
+    <div class="skill">
+        <span>js 80%</span>
+        <div class="bar"><div class="js"></div></div>
+    </div>
+    <div class="skill">
+        <span>anime 100%</span>
+        <div class="bar"><div class="anime"></div></div>
+    </div>
+</section>
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea class="asd" placeholder="message" class="as"></textarea>
+            <button >sand Message</button>
+          <div class="bumba">
+          </div>
+        </form>
+        <div>
+            <p>Phone: +251-945-11-81-51</p>
+            <p>Email: contact@gmail.com</p>
+            </div>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>© Tesfa Derbie</p>
+</footer>
+<script>
+const words = ["I am G11 Web Design student"];
+let i = 0;
+let j = 0;
+let currentWord = "";
+let isDeleting = false;
+function type() {
+    currentWord = words[i];
+    if (!isDeleting) {
+        document.getElementById("typing").innerHTML = currentWord.substring(0, j + 1);
+        j++;
+        if (j === currentWord.length) {
+            isDeleting = true;
+            setTimeout(type, 1000);
+            return;
+        }
+    } else {
+        document.getElementById("typing").innerHTML = currentWord.substring(0, j - 1);
+        j--;
+        if (j === 0) {
+            isDeleting = false;
+            i++;
+            if (i === words.length) i = 0;
+        }
+    }
+    setTimeout(type, isDeleting ? 50 : 100);
+}
+type();
+</script>
+</body>
+</html>

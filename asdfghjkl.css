@@ -1,0 +1,59 @@
+
+body {
+    background: aqua;
+    font-family: Arial;
+    margin: 0;
+}
+
+/* Navbar */
+header {
+    background: crimson;
+    padding: 15px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: blueviolet;
+}
+
+/* Button */
+.btn {
+    background: crimson;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+/* Typing cursor */
+#typing {
+    border-right: 3px solid black;
+    padding-right: 5px;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+
